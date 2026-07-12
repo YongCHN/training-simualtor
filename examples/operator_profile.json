@@ -1,0 +1,24 @@
+{
+  "name": "example_h200_qwen3_calibration",
+  "operator_overrides": [
+    {
+      "name": "fp8_expert_wgrad_calibrated",
+      "match": {
+        "op_type": "gemm",
+        "role": "moe_expert_wgrad",
+        "dtype": "fp8"
+      },
+      "tflops": 1180,
+      "min_latency_us": 20
+    },
+    {
+      "name": "ep_alltoall_cross_node_calibrated",
+      "match": {
+        "op_type": "collective",
+        "collective_type": "alltoall"
+      },
+      "network_bandwidth_gbps": 1800,
+      "launch_overhead_us": 10
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "tp": [1, 2],
+  "pp": [1, 2, 5],
+  "cp": [1, 2],
+  "ep": [1, 8, 16],
+  "etp": [1, 2],
+  "vpp": [1, 2],
+  "cuda_device_max_connections": [1, 16],
+  "ep_a2a_overlap": [false, true],
+  "delay_wgrad_compute": [false, true],
+  "allow_unused_gpus": false
+}
